@@ -1,0 +1,18 @@
+[Unit]
+Description=Jarvis Assistant Service
+After=network.target sound.target mosquitto.service
+Wants=mosquitto.service
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/jarvis
+Environment="PATH=/home/pi/jarvis/jarvis_env/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ExecStart=/home/pi/jarvis/jarvis_env/bin/python /home/pi/jarvis/jarvis.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

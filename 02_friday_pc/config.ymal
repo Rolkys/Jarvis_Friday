@@ -1,0 +1,21 @@
+# ============================================
+# CONFIGURACIÓN DE FRIDAY (PC con Windows)
+# ============================================
+
+# Comunicación MQTT con Jarvis
+mqtt_broker: localhost
+mqtt_port: 1883
+
+# Ollama (IA local)
+ollama_url: http://localhost:11434
+ollama_modelo: llama3.2:3b
+
+# Whisper (voz a texto)
+whisper_modelo: base
+
+# MAC del PC para Wake-on-LAN
+# La obtienes con: ipconfig /all | findstr "Dirección física"
+pc_mac: "AA:BB:CC:DD:EE:FF"
+
+# Nivel de registro
+log_level: INFO

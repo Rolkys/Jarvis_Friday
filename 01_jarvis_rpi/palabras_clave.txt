@@ -1,0 +1,104 @@
+# ============================================
+# PALABRAS CLAVE PARA JARVIS
+# ============================================
+# 
+# Las primeras son las que activan a Jarvis (empieza a escuchar)
+# Las siguientes son los comandos que entiende
+#
+# ============================================
+
+# ============================================
+# PALABRAS PARA ACTIVAR A JARVIS
+# Di una de estas y Jarvis te responderá "¿Dime?"
+# ============================================
+
+jarvis
+javis
+friday
+oye jarvis
+computadora
+asistente
+
+# ============================================
+# COMANDOS PARA EL ORDENADOR
+# ============================================
+
+enciende el ordenador
+prende el pc
+arranca el ordenador
+
+apaga el ordenador
+apaga el pc
+
+bloquea el ordenador
+bloquear pc
+cierra sesión
+
+suspende el ordenador
+ponlo en suspensión
+
+# ============================================
+# COMANDOS PARA APLICACIONES
+# ============================================
+
+abre navegador
+abre chrome
+abre internet
+
+abre youtube
+pon youtube
+
+abre visual studio
+abre el editor
+
+abre spotify
+pon música
+
+# ============================================
+# PREGUNTAS Y COMANDOS BÁSICOS
+# ============================================
+
+qué hora es
+dime la hora
+
+qué fecha es
+qué día es hoy
+
+cómo estás
+qué tal estás
+
+quién eres
+qué eres
+
+# ============================================
+# COMANDOS PARA CASA (luces, persianas...)
+# ============================================
+
+enciende la luz
+prende la luz
+
+apaga la luz
+
+sube la persiana
+levanta la persiana
+
+baja la persiana
+
+# ============================================
+# PROGRAMAR TAREAS
+# ============================================
+
+recuérdame
+alarma
+temporizador
+programa
+
+# ============================================
+# PARA SALIR O APAGAR A JARVIS
+# ============================================
+
+salir
+apágate
+termina
+adiós
+hasta luego

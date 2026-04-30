@@ -1,0 +1,19 @@
+# ============================================
+# CONFIGURACIÓN DE JARVIS (Raspberry Pi)
+# ============================================
+
+# Comunicación MQTT con Friday
+
+mqtt_broker: localhost
+mqtt_port: 1883
+
+# Datos del PC para Wake-on-LAN
+# La MAC la obtienes en Windows con: ipconfig /all
+pc_mac: "AA:BB:CC:DD:EE:FF"
+pc_ip: "192.168.1.100"
+
+# Configuración de audio
+segundos_grabacion: 4
+
+# Nivel de registro (DEBUG, INFO, WARNING, ERROR)
+log_level: INFO
