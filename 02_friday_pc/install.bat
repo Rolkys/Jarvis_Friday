@@ -4,11 +4,23 @@ echo   FRIDAY - Instalacion en Windows
 echo ========================================
 echo.
 
-echo [1/5] Instalando dependencias de Python...
+echo [1/7] Instalando dependencias base...
 pip install paho-mqtt requests PyYAML openai-whisper pyautogui wakeonlan
 
 echo.
-echo [2/5] Verificando Ollama...
+echo [2/7] Instalando reconocimiento facial...
+pip install face-recognition opencv-python
+
+echo.
+echo [3/7] Instalando notificaciones Telegram...
+pip install python-telegram-bot
+
+echo.
+echo [4/7] Instalando tareas programadas...
+pip install apscheduler python-dateutil psutil
+
+echo.
+echo [5/7] Verificando Ollama...
 ollama --version >nul 2>&1
 if errorlevel 1 (
     echo ❌ Ollama no instalado
@@ -20,29 +32,17 @@ if errorlevel 1 (
 )
 
 echo.
-echo [3/5] Verificando FFmpeg...
+echo [6/7] Verificando FFmpeg...
 ffmpeg -version >nul 2>&1
 if errorlevel 1 (
     echo ❌ FFmpeg no instalado
     echo    Instalar con: winget install ffmpeg
-    echo    O descargar de gyan.dev
 ) else (
     echo ✅ FFmpeg instalado
 )
 
 echo.
-echo [4/5] Verificando Mosquitto...
-sc query mosquitto >nul 2>&1
-if errorlevel 1 (
-    echo ❌ Mosquitto no instalado
-    echo    Descargar desde https://mosquitto.org/download
-    echo    Instalar marcando la opcion "Service"
-) else (
-    echo ✅ Mosquitto instalado y ejecutandose
-)
-
-echo.
-echo [5/5] Creando archivo de configuracion...
+echo [7/7] Creando archivo de configuracion...
 if not exist config.yaml (
     echo Creando config.yaml por defecto...
     (
@@ -66,8 +66,8 @@ echo.
 echo Para ejecutar Friday:
 echo   python friday.py
 echo.
-echo Para probar que todo funciona:
-echo   python -c "import whisper; print('Whisper OK')"
-echo   python -c "import pyautogui; print('PyAutoGUI OK')"
+echo Para probar reconocimiento facial:
+echo   cd ..\04_mejoras
+echo   python reconocimiento_facial.py
 echo.
 pause
