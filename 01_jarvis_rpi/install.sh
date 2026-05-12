@@ -25,7 +25,7 @@ mkdir -p ~/jarvis
 if [-f "jarvis.py"]; then
     cp jarvis.py ~/jarvis/
     cp requirements.txt ~/jarvis/
-    cp config.ymal ~/jarvis/ 2>/dev/null || true
+    cp config.yaml ~/jarvis/ 2>/dev/null || true
     cp palabras_clave.txt ~/jarvis/ 2>/dev/null || true
     echo "Archivos copiados a ~/jarvis/"
 else
@@ -42,7 +42,7 @@ source ~/jarvis_env/bin/activate
 #instalar librerias de python
 echo "Instalando librerías de Python..."
 pip install --upgrade pip
-pip install paho-mqtt PyYMAL pvporcupine pyaudio
+pip install paho-mqtt PyYAML pvporcupine pyaudio
 
 #configurar MQTT brocker
 
