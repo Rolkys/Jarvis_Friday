@@ -1,0 +1,56 @@
+# ============================================
+# CONFIGURACIÓN DE MEJORAS PARA JARVIS/FRIDAY
+# ============================================
+
+# Reconocimiento facial
+reconocimiento_facial:
+  enabled: true                    # Activar/desactivar
+  camera_id: 0                     # 0 = cámara por defecto
+  saludo_activado: true            # Saludar al reconocer
+  intervalo_saludo_segundos: 300   # 5 minutos entre saludos (no repetir cada vez)
+  confianza_minima: 0.6            # 0.6 = 60% de confianza
+  carpeta_fotos: "known_faces/"    # Carpeta con las fotos para entrenar
+  archivo_encodings: "face_encodings.pkl"
+
+# Notificaciones Telegram
+telegram:
+  enabled: true                    # Activar/desactivar
+  token: "TU_TOKEN_AQUI"           # Token del bot (crear con @BotFather)
+  chat_id: "TU_CHAT_ID_AQUI"       # Tu ID de usuario (obtener con @userinfobot)
+  alertas_movimiento: true         # Enviar alertas al detectar movimiento
+  enviar_fotos: true               # Enviar fotos en las alertas
+  saludos_personales: true         # Enviar saludo cuando alguien conocido entra
+  recordatorios: true              # Enviar recordatorios programados
+
+# Tareas programadas
+tareas_programadas:
+  enabled: true                    # Activar/desactivar
+  db_path: "tareas.sqlite"         # Base de datos para guardar tareas
+
+  # Tareas predeterminadas (ejemplos - descomenta las que quieras)
+  tareas_ejemplo:
+    - nombre: "encender_pc_laborable"
+      accion: "encender_pc"
+      horario: "09:00"
+      dias: ["lunes", "martes", "miercoles", "jueves", "viernes"]
+      # activado: false
+
+    - nombre: "apagar_pc_noche"
+      accion: "apagar_pc"
+      horario: "23:00"
+      dias: ["lunes", "martes", "miercoles", "jueves", "viernes"]
+      # activado: false
+
+    - nombre: "recordatorio_medicina"
+      accion: "recordatorio"
+      horario: "20:00"
+      params:
+        mensaje: "Hora de tomar la medicina"
+      # activado: false
+
+# Configuración general
+general:
+  idioma: "es"                     # Español
+  zona_horaria: "Europe/Madrid"    # Zona horaria
+  log_level: "INFO"                # DEBUG, INFO, WARNING, ERROR
+  notificar_errores: true          # Enviar errores por telegram
